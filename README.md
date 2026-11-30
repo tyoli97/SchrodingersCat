@@ -1,4 +1,4 @@
-# Schrödinger’s Cat Simulation
+# Schrödinger’s Cat Simulation 
 
 This repository contains a **Python-based simulation of Schrödinger’s cat**, a famous quantum mechanics thought experiment, using the **QuTiP** library.
 
@@ -209,7 +209,7 @@ Proceedings of the American Philosophical Society, 124(5), 323–338. (Original 
 <https://doi.org/10.48550/arXiv.quant-ph/0306072>
 
 * Becker R. (2025). Seeing Quantum Weirdness. Medium.  
-  <https://medium.com/@ratwolf/seeing-quantum-weirdness-e977d97a3214>
+ 
 
 ---
 
